@@ -1,12 +1,12 @@
 ---
 section: Software Demonstrations
-title: "PGM_PyLib: A Toolkit for Probabilistic Graphical Models \r in Python"
-abstract: "PGM{_}PyLib is a toolkit that contains a wide range of \r Probabilistic
-  Graphical Models algorithms implemented in Python, and \r serves as a companion
-  of the book Probabilistic Graphical Models: \r Principles and Applications. Currently,
-  the algorithms implemented \r include: Bayesian classifiers, hidden Markov models,
-  Markov random \r fields, and Bayesian networks; as well as some general functions.
-  The \r toolkit is open source, can be downloaded from: \r https://github.com/jona2510/PGM{_}PyLib
+title: "PGM_PyLib: A Toolkit for Probabilistic Graphical Models  in Python"
+abstract: "PGM{_}PyLib is a toolkit that contains a wide range of  Probabilistic
+  Graphical Models algorithms implemented in Python, and  serves as a companion
+  of the book Probabilistic Graphical Models:  Principles and Applications. Currently,
+  the algorithms implemented  include: Bayesian classifiers, hidden Markov models,
+  Markov random  fields, and Bayesian networks; as well as some general functions.
+  The  toolkit is open source, can be downloaded from:  https://github.com/jona2510/PGM{_}PyLib
   ."
 layout: inproceedings
 series: Proceedings of Machine Learning Research
@@ -14,7 +14,7 @@ publisher: PMLR
 issn: 2640-3498
 id: serrano-perez20a
 month: 0
-tex_title: "PGM{_}PyLib: A Toolkit for Probabilistic Graphical Models \r in Python"
+tex_title: "PGM{_}PyLib: A Toolkit for Probabilistic Graphical Models  in Python"
 firstpage: 625
 lastpage: 628
 page: 625-628
